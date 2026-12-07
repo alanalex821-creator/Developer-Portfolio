@@ -1,0 +1,34 @@
+$ ls -la ~
+total 24
+drwxr-x--- 3 ALAN ALAN 4096 Dec  7 13:34 .
+drwxr-xr-x 4 root root 4096 Dec  7 13:32 ..
+-rw-r--r-- 1 ALAN ALAN  220 Nov 20 18:55 .bash_logout
+-rw-r--r-- 1 ALAN ALAN 3771 Nov 20 18:55 .bashrc
+-rw-r--r-- 1 ALAN ALAN  807 Nov 20 18:55 .profile
+drwxr-xr-x 8 ALAN ALAN 4096 Dec  7 13:34 DeveloperPortfolio
+$ ps aux | head -10
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1  0.1  0.1  44824  6808 ?        SLl  13:32   0:00 /process_api --firecracker-init --addr 0.0.0.0:2024 --max-ws-buffer-size 32768 --block-local-connections --log-vsock-port 5002 --control-vsock-port 5001 --listen-vsock-port 2024 --tcp-readiness-only
+root         2  0.0  0.0      0     0 ?        S    13:32   0:00 [kthreadd]
+root         3  0.0  0.0      0     0 ?        S    13:32   0:00 [pool_workqueue_release]
+root         4  0.0  0.0      0     0 ?        I<   13:32   0:00 [kworker/R-rcu_gp]
+root         5  0.0  0.0      0     0 ?        I<   13:32   0:00 [kworker/R-sync_wq]
+root         6  0.0  0.0      0     0 ?        I<   13:32   0:00 [kworker/R-kvfree_rcu_reclaim]
+root         7  0.0  0.0      0     0 ?        I<   13:32   0:00 [kworker/R-slub_flushwq]
+root         8  0.0  0.0      0     0 ?        I<   13:32   0:00 [kworker/R-netns]
+root         9  0.0  0.0      0     0 ?        I    13:32   0:00 [kworker/0:0-events]
+$ df -h
+Filesystem                                                                         Size  Used Avail Use% Mounted on
+tmpfs                                                                              3.9G  416K  3.9G   1% /dev/shm
+/dev/vda                                                                           252G  6.2G   10G  39% /
+model_tools_unavailable                                                            4.0K     0  4.0K   0% /mnt/sandboxing/model_tools_env/v1/python
+tmpfs                                                                              2.0G     0  2.0G   0% /sys/fs/cgroup
+tmpfs                                                                              1.0M     0  1.0M   0% /run/sandbox-telemetry
+rclone-filestore:claude_chat_014WfriBxyLGdGhRUoGQUoPf:/mnt/user-data/tool_results  1.0P     0  1.0P   0% /mnt/user-data/tool_results
+rclone-filestore:claude_chat_014WfriBxyLGdGhRUoGQUoPf:/mnt/user-data/outputs       1.0P     0  1.0P   0% /mnt/user-data/outputs
+rclone-filestore:claude_chat_014WfriBxyLGdGhRUoGQUoPf:/mnt/user-data/uploads       1.0P     0  1.0P   0% /mnt/user-data/uploads
+rclone-filestore:claude_chat_014WfriBxyLGdGhRUoGQUoPf:/mnt/transcripts             1.0P     0  1.0P   0% /mnt/transcripts
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           3.9Gi       282Mi       3.6Gi        14Mi       273Mi       3.6Gi
+Swap:             0B          0B          0B
